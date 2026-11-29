@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050914">
+  <meta name="description" content="ZIPRO ROM — catalogue gaming PSP, PS2, PS3 et APK.">
+  <title>ZIPRO ROM — Gaming Downloads</title>
+  <link rel="icon" href="assets/zipro-rom-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ZIPRO ROM accueil">
+      <img src="assets/zipro-rom-logo.png" alt="Logo ZIPRO ROM">
+      <span>ZIPRO <b>ROM</b></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#categories">Catégories</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DOWNLOAD • GAMING • ROMS</p>
+        <h1>Bienvenue sur <span>ZIPRO ROM</span></h1>
+        <p class="hero-text">Retrouve ton catalogue gaming dans une interface simple, rapide et pensée pour Android.</p>
+        <a class="primary-btn" href="#catalogue">Explorer le catalogue <span>↘</span></a>
+      </div>
+      <div class="hero-art"><img src="assets/zipro-rom-logo.png" alt="Mascotte ZIPRO ROM"></div>
+      <div class="glow glow-one"></div><div class="glow glow-two"></div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">PAR PLATEFORME</p><h2>Catégories</h2></div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card active" data-filter="Tous"><span>🎮</span><b>Tout</b></button>
+        <button class="category-card" data-filter="PSP"><span>🕹️</span><b>PSP</b></button>
+        <button class="category-card" data-filter="PS2"><span>🎯</span><b>PS2</b></button>
+        <button class="category-card" data-filter="PS3"><span>⚡</span><b>PS3</b><small>Bientôt</small></button>
+        <button class="category-card" data-filter="APK MOD"><span>📦</span><b>APK MOD</b><small>Bientôt</small></button>
+      </div>
+    </section>
+
+    <section class="catalogue" id="catalogue">
+      <div class="section-heading catalog-heading">
+        <div><p class="eyebrow">SÉLECTION ZIPRO</p><h2>Le catalogue</h2></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher un jeu…"></label>
+      </div>
+      <div class="results-line"><span id="resultCount">Chargement…</span><span class="online-dot">Catalogue démo</span></div>
+      <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>Aucun jeu trouvé dans cette catégorie.</p>
+    </section>
+
+    <section class="info-panel" id="apropos">
+      <div class="info-icon">ⓘ</div>
+      <div><h3>À propos de ZIPRO ROM</h3><p>Cette première version est un catalogue. Les gros fichiers ne sont pas hébergés dans l’application : les boutons de téléchargement ouvriront un lien externe dans le navigateur lorsqu’un lien autorisé sera ajouté.</p></div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> ZIPRO ROM</span><span>Fait pour les gamers 💙</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

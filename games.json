@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ps2-football",
+    "title": "Football (mod PS2)",
+    "platform": "PS2",
+    "image": "assets/ps2-football.webp",
+    "description": "Version football modifiée pour PS2. Vérifie la compatibilité et les droits de distribution avant de publier.",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "god-of-war-ghost-of-sparta",
+    "title": "God of War: Ghost of Sparta",
+    "platform": "PSP",
+    "image": "assets/god-of-war-ghost-of-sparta.webp",
+    "description": "Jaquette PSP fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "lego-batman",
+    "title": "LEGO Batman: The Video Game",
+    "platform": "PSP",
+    "image": "assets/lego-batman.webp",
+    "description": "Jaquette PSP fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": false
+  },
+  {
+    "id": "cars-psp",
+    "title": "Cars",
+    "platform": "PSP",
+    "image": "assets/cars-psp.webp",
+    "description": "Jaquette PSP fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": false
+  },
+  {
+    "id": "gta-vice-city-stories",
+    "title": "Grand Theft Auto: Vice City Stories",
+    "platform": "PSP",
+    "image": "assets/gta-vice-city-stories.webp",
+    "description": "Jaquette PSP fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "downhill-domination",
+    "title": "Downhill Domination",
+    "platform": "PS2",
+    "image": "assets/downhill-domination.webp",
+    "description": "Jaquette PS2 fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": false
+  },
+  {
+    "id": "resident-evil-4",
+    "title": "Resident Evil 4",
+    "platform": "PS2",
+    "image": "assets/resident-evil-4.webp",
+    "description": "Jaquette PS2 fournie pour le catalogue ZIPRO ROM.",
+    "downloadUrl": "",
+    "featured": false
+  }
+]
